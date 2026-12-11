@@ -1,280 +1,71 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,25:161b22,50:58a6ff,75:1f6feb,100:0d1117&height=320&section=header&text=JOSEPH%20MBURU&fontSize=80&fontColor=ffffff&desc=SOFTWARE%20ENGINEER%20%7C%20FULLSTACK%20DEVELOPER%20%7C%20NAIROBI%2C%20KENYA&descSize=18&descAlignY=65&animation=twinkling" />
+# Joseph Mburu
 
-<br />
+### Software Engineer — Full-Stack Platforms & Business Systems
 
-<div align="center">
-  <a href="mailto:j.mburu.pro@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/joseph-mburu-n">
-    <img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>&nbsp;&nbsp;
-  <a href="https://josephm-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</div>
+Nairobi, Kenya. I build web applications for education, consultancy and nonprofit organisations, combining responsive interfaces with APIs, administration tools and operational workflows.
 
-<br />
-<br />
+[INTAVOR](https://intavor.co.ke) · [LinkedIn](https://www.linkedin.com/in/joseph-mburu-n) · [Email](mailto:j.mburu.pro@gmail.com)
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=750&lines=Scholarship+%E2%86%92+Internship+%E2%86%92+Full-time+Engineer.;Four+client+platforms+built+in+parallel.;All+six+live.+All+six+earned." alt="Typing SVG" />
-</div>
+## What I work on
 
-<br />
-<br />
+- **Product development at Chanzo Technologies:** Laravel and Blade contributions across procurement, vendor reporting, Excel exports, modal forms, AJAX search and pagination. I also developed and maintain the Next.js public website.
+- **Independent client delivery:** public websites and the systems behind content, bookings, events, reporting and administration.
+- **INTAVOR:** the independent web studio I founded in Nairobi, with selected client work and a Next.js and TypeScript website.
 
----
+## Selected projects
 
-<br />
+### Stratedge Solutions
 
-<div align="center">
+![Stratedge Solutions public website](assets/projects/stratedge.png)
 
-<h3>One year. The kind that usually takes three.</h3>
+A consultancy website and administration platform built with **React, TypeScript, Django REST Framework and MySQL**. My work includes content management, enquiries, discovery-call bookings, event registration, Excel reports, and persistent email delivery with retries and payment-verification notifications. Deployment uses GitHub Actions and cPanel/Passenger.
 
-<br />
+[Live website](https://stratedgesolutions.co.ke)
 
-**February 2025** — Earned a scholarship at Moringa School.
-<br />
-**October 2025** — Joined Chanzo Technologies as an intern.
-<br />
-**December 2025** — Shipped their company website solo. It became their primary lead generation tool.
-<br />
-**January 2026** — Converted to full-time Junior Engineer.
-<br />
-**The whole time** — independently designing, building, and deploying production platforms for real clients.
+### Nyota Roots
 
-<br />
-<br />
+![Nyota Roots public website](assets/projects/nyota.png)
 
-> **Six platforms are live right now because of this code.**
-> **Founders open dashboards built from scratch every morning.**
-> **Every single one shipped as infrastructure — not a demo.**
+Two distinct projects: a **public programme website** and a **programme-management application** built with React, TypeScript, Django and MySQL. The application covers school and parent-group enrolment, consent, scheduling, attendance, assessments, reporting, facilitator pay and role-specific access. Recent work includes consolidated student-record PDFs and encrypted recovery tooling.
 
-</div>
+The application remains in **pre-launch development**; bank acceptance and live payments are pending. The linked public website is separate from the application.
 
-<br />
-<br />
+[Public programme website](https://nyotaroots.stratedgesolutions.co.ke)
 
----
+### Sun Rays Foundation
 
-<br />
+![Sun Rays Foundation public website](assets/projects/sunrays.png)
 
-<div align="center">
+A nonprofit website and CMS built with **React, TypeScript, Django REST Framework and MySQL**. My work includes public programme, event and gallery pages, protected administration, database-backed image storage, and crop/position controls with persistent upload previews.
 
-## STACK
+[Live website](https://sunraysfoundationafrica.org)
 
-<br />
+### Chanzo Technologies
 
-**Frontend**
+![Chanzo Technologies public website](assets/projects/chanzo.png)
 
-<br />
+A **Next.js and React public website** with backend-driven blog content, responsive layouts and search metadata. My separate contributions to the shared Laravel school-management platform include procurement workflows, branch-currency display, item-level vendor reporting and administration improvements.
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,tailwind,html,css&perline=7&theme=dark" />
+[Public website](https://chanzo.co.ke)
 
-<br />
+### INTAVOR
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![INTAVOR public website](assets/projects/intavor.png)
 
-<br /><br />
+An independent web studio website built with **Next.js, React, TypeScript and Tailwind CSS**, with selected project case studies, search metadata and validated contact forms.
 
-**Backend**
+[Studio and selected work](https://intavor.co.ke)
 
-<br />
+## Technologies
 
-<img src="https://skillicons.dev/icons?i=django,python,laravel,mysql&perline=4&theme=dark" />
+**Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap.
 
-<br />
+**Backend and data:** Python, Django, Django REST Framework, PHP, Laravel, REST APIs, MySQL.
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Delivery:** Git, GitHub Actions, cPanel/Passenger, Vercel, automated testing and responsive UI verification.
 
-<br /><br />
+## Education
 
-**Tooling & Deployment**
+**Software Engineering Certificate — Moringa School, 2025.** Front-end and back-end programming; course included Flatiron School content.
 
-<br />
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,linux&perline=4&theme=dark" />
-
-<br />
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</div>
-
-<br />
-<br />
-
----
-
-<br />
-
-<div align="center">
-
-## WHAT I'VE SHIPPED
-
-</div>
-
-<br />
-
----
-
-### 🔷 Stratedge Solutions — Full-Stack Business Platform
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
-
-**A complete business operating system — not a website.** Database architecture, REST API, JWT-authenticated admin panel the founder logs into every morning, multi-step booking wizard with dual transactional emails, real-time contact analytics dashboard. Deployed on cPanel via Passenger WSGI.
-
-*Every feature runs a live consultancy.*
-
-<a href="https://stratedgesolutions.co.ke"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/J-JMN/STRATEDGE-SOLUTIONS"><img src="https://img.shields.io/badge/SOURCE-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-### 🔷 Sun Rays Foundation — NGO Platform `Active Retainer`
-
-![React.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MYSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**A portfolio template the foundation discovered independently.** They found the showcase, commissioned the full official rebuild, and became a long-term retainer client. Complete ground-up rebuild — React.js, Django REST API and TypeScript — a fresh contemporary design with improved design and navigation, Blog CMS, Custom Admin dashboard, Email notifications, CMS models and API endpoints for programs, locations, partners, milestones, and testimonials with admin CRUD operations and public views,accessibility-first principles, and engaging storytelling interfaces.. The first client relationship built entirely on the work speaking for itself.
-
-*Ongoing. Active. Earned.*
-
-<a href="https://sunraysfoundation.org"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/J-JMN/sunraysfoundation.africa"><img src="https://img.shields.io/badge/SOURCE-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-### 🔷 Chanzo Technologies — Company Website `Active`
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-**The internship deliverable that closed the job offer.** Scroll-driven animations, dynamic service architecture, fully responsive. Built solo from zero during the internship. Delivered a production-ready site that became the company's primary inbound channel — and converted an internship into a full-time engineering role.
-
-*The work closed the deal.*
-
-<a href="https://chanzo.co.ke"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
----
-
-### 🔷 Nyota Roots — Educational Platform
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Commissioned directly off the Stratedge delivery.** A client who trusted the work enough to come back immediately. Three distinct audience pathways — parents, schools, organisations — course catalogues, certification pages, institutional lead capture. Has opened real partnership conversations for the client.
-
-*A second commission before the first one was cold.*
-
-<a href="https://nyotaroots.stratedgesolutions.co.ke"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/J-JMN/nyotaroots"><img src="https://img.shields.io/badge/SOURCE-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-### 🔷 Sun Rays Foundation Template — NGO Showcase
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**The showcase that generated the client.** Built as a portfolio piece to demonstrate NGO web design. The foundation found it independently, commissioned the full official rebuild, and became a retainer. A template that did not just demonstrate the skill — it created the opportunity.
-
-*A portfolio piece that converted.*
-
-<a href="https://sun-rays-foundation.vercel.app"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/J-JMN/sun-rays-foundation"><img src="https://img.shields.io/badge/SOURCE-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-### 🔷 Enhanced Tic Tac Toe — Browser Game Engine
-
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Canvas API](https://img.shields.io/badge/Canvas_API-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Web Audio API](https://img.shields.io/badge/Web_Audio_API-1572B6?style=flat-square&logo=html5&logoColor=white)
-
-**The deliberate choice most developers skip.** Minimax AI across 4 difficulty tiers. 80+ achievements. Persistent scoring. Rewards engine. Particle effects hand-rolled directly on the Canvas API. Procedural sound built natively through the Web Audio API. Zero external graphics or audio libraries — every effect written against the platform itself.
-
-*Reaching for the platform when others reach for a library.*
-
-<a href="https://tic-tac-toe-rho-two-61.vercel.app"><img src="https://img.shields.io/badge/LIVE_SITE-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/J-JMN/TicTacToe"><img src="https://img.shields.io/badge/SOURCE-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br />
-<br />
-
----
-
-<br />
-
-<div align="center">
-
-## CURRENTLY
-
-<br />
-
-**Chanzo Technologies** — Frontend engineering and full-stack contributions in Next.js and Laravel
-
-<br />
-
-**Sun Rays Foundation** — Active retainer. Ongoing platform development and CMS iteration.
-
-<br />
-
-**Open to the right commission** — If the problem is real and the timeline is serious, reach out.
-
-<br />
-<br />
-
----
-
-<br />
-
-**Software Engineering Certification** — Moringa School `Feb 2025 – Aug 2025`
-<br />
-Scholarship recipient · Led the Phase 5 capstone team · Outstanding performance
-
-<br />
-<br />
-
----
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=J-JMN&style=for-the-badge&color=1a1b27&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile Views" />
-
-<br /><br />
-
-**_Nairobi-built. Production-proven. The work is the proof._**
-
-</div>
-
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,25:161b22,50:58a6ff,75:1f6feb,100:0d1117&height=150&section=footer" />
+Additional African Management Institute training in project planning, implementation, communication, leadership, problem solving and professional effectiveness. Completed one-day AI Web Design Training in 2026.
